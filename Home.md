@@ -1,3 +1,7 @@
 # Group 2
-|Name|Address|Hobbies|
+|NAME|DEPARTMENT|HOBBIES|
 |----|-------|-------|
+|Keerthana G Naik|Civil|Painting|
+|Savita Hanji|Maths|
+|Anirudha Potar|CSE|
+|Sandeep Kudal|EC|
